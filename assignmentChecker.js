@@ -585,10 +585,10 @@ function validCode(sv, assignment)
 
     for(i = 1; i<assignment; i++)
     {
-        validationCode.nextInt(1000,9999);
+        validationCode.nextInt(10000,99999);
     }
 
-    return validationCode.nextInt(1000,9999);
+    return validationCode.nextInt(10000,99999);
 }
 
 //returns sample variance
